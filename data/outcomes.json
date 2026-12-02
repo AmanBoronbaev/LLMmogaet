@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:14:52Z",
+  "as_of": "2026-12-02T19:17:08Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -462,6 +462,11 @@
       "merged_at": null
     },
     "https://github.com/caolan/async/pull/2150": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/petgraph/petgraph/pull/1098": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
