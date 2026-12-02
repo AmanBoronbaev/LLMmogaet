@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:40:10Z",
+  "as_of": "2026-12-02T18:40:33Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -212,6 +212,11 @@
       "merged_at": null
     },
     "https://github.com/rustgd/cgmath/pull/568": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/jmespath/jmespath.py/pull/402": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
