@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:48:11Z",
+  "as_of": "2026-12-02T18:48:36Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -272,6 +272,11 @@
       "merged_at": null
     },
     "https://github.com/plotters-rs/plotters/pull/751": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/rxi/json.lua/pull/57": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
