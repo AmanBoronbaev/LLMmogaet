@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:58:22Z",
+  "as_of": "2026-12-02T18:58:51Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -367,6 +367,11 @@
       "merged_at": null
     },
     "https://github.com/vrld/hump/pull/136": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/console-rs/dialoguer/pull/371": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
