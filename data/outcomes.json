@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:09:12Z",
+  "as_of": "2026-12-02T19:11:17Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -432,6 +432,11 @@
       "merged_at": null
     },
     "https://github.com/p-ranav/indicators/pull/163": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/rough-stuff/rough/pull/240": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
