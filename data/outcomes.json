@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T17:43:11Z",
+  "as_of": "2026-12-02T17:48:25Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -112,6 +112,11 @@
       "merged_at": null
     },
     "https://github.com/XAMPPRocky/tokei/pull/1403": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/boyter/scc/pull/832": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
