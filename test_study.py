@@ -5,7 +5,7 @@ import study
 
 def entry(number, group="no", opened="2026-12-03T00:00:00Z"):
     return dict(zip(study.COLUMNS, (
-        f"https://github.com/example/project/pull/{number}", "prospective", opened,
+        f"https://github.com/example/project-{number}/pull/{number}", "prospective", opened,
         1000, opened, group, group, "original description", "",
     )))
 
@@ -43,6 +43,18 @@ class StudyTests(unittest.TestCase):
         self.assertEqual(study.classify(pr), ("yes", "opening author statement", "original"))
         pr["userContentEdits"]["nodes"][0]["diff"] = None
         self.assertEqual(study.classify(pr)[0], "review")
+
+    def test_distinct_repositories_apply_to_the_additional_series(self):
+        first = entry(1, opened=study.ADDITIONAL_START)
+        same_repo = entry(2) | {"pr": first["pr"].replace("/pull/1", "/pull/2")}
+        before = first | {"opened_at": "2026-12-02T15:31:47Z"}
+        study.validate([before, same_repo])
+        with self.assertRaisesRegex(ValueError, "different repository"):
+            study.validate([first, same_repo])
+
+        full = [entry(i, group="yes", opened=study.ADDITIONAL_START) for i in range(1, 51)]
+        study.validate(full + [same_repo])
+        self.assertEqual(len(study.additional_series(full + [same_repo])), 50)
 
     def test_quotas_duplicates_history_and_threshold(self):
         valid = [entry(i) for i in range(1, 51)]

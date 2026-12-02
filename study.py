@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 AUTHOR = "AmanBoronbaev"
 START = "2026-12-02T14:56:00Z"
+ADDITIONAL_START = "2026-12-02T16:01:51Z"  # gonum/plot #811
+ADDITIONAL_TARGET = 50
 MIN_STARS = 1000
 TARGET = 50
 WINDOW = timedelta(days=30)
@@ -122,6 +124,11 @@ def classify(pr):
     return "no", "no opening statement detected", revision
 
 
+def additional_series(rows):
+    eligible = (r for r in rows if r["phase"] == "prospective" and r["opened_at"] >= ADDITIONAL_START)
+    return sorted(eligible, key=lambda r: (r["opened_at"], r["pr"]))[:ADDITIONAL_TARGET]
+
+
 def validate(rows):
     seen = set()
     groups = Counter()
@@ -146,6 +153,10 @@ def validate(rows):
         groups[group] += 1
     if max(groups.values(), default=0) > TARGET:
         raise ValueError("Group exceeds 50 PRs.")
+    series = additional_series(rows)
+    repos = {r["pr"].split("/pull/")[0].lower() for r in series}
+    if len(repos) != len(series):
+        raise ValueError("The additional series requires a different repository for each PR.")
 
 
 def register(rows, url, group):
@@ -201,10 +212,13 @@ def render(rows, snapshot):
         raise ValueError("Registry and snapshot refer to different PRs")
     stamp = snapshot["as_of"]
     now = instant(stamp)
+    series_size = len(additional_series(cohort))
     lines = [
         "# Слияния по группам", "", f"Срез GitHub на {stamp[:10]} в {stamp[11:19]} UTC. "
         f"В выборке **{len(cohort)} из {2 * TARGET} PR**, "
         f"репозиториев — {len({r['pr'].split('/pull/')[0] for r in cohort})}.", "",
+        f"В дополнительной серии опубликовано **{series_size} из {ADDITIONAL_TARGET} PR** в разных проектах. "
+        "Серия включает код, тесты и документацию начиная с Gonum #811.", "",
         "| Группа исследования | PR | Влиты | Закрыты без слияния | Открыты | Влиты к дате среза | До 50 |",
         "|---|---:|---:|---:|---:|---:|---:|",
     ]
