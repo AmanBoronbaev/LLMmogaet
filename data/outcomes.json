@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T16:17:44Z",
+  "as_of": "2026-12-02T16:27:35Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -52,6 +52,11 @@
       "merged_at": null
     },
     "https://github.com/pterm/pterm/pull/838": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/emirpasic/gods/pull/301": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
