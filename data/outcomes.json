@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T17:15:22Z",
+  "as_of": "2026-12-02T17:24:10Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -92,6 +92,11 @@
       "merged_at": null
     },
     "https://github.com/libgit2/pygit2/pull/1512": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/javascript-tutorial/ru.javascript.info/pull/2209": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
