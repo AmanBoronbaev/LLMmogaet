@@ -67,7 +67,7 @@ def fetch(urls, *, opening=False):
     if opening:
         fields += """
             title body lastEditedAt
-            commits(first:100) {totalCount nodes{commit{message author{user{login}}}}}
+            commits(first:100) {totalCount nodes{commit{message}}}
             userContentEdits(last:1) {nodes {id editedAt deletedAt diff}}
             timelineItems(first:1,itemTypes:[RENAMED_TITLE_EVENT]) {
               nodes {... on RenamedTitleEvent {previousTitle}}
@@ -231,38 +231,57 @@ def render(rows, snapshot):
               "", "## Слияние за первые 30 суток", "",
               "| Группа | PR с полным окном | Влиты за 30 суток | Доля | Окно ещё идёт |",
               "|---|---:|---:|---:|---:|"]
-    rates = {}
-    for key, name in GROUPS.items():
-        part = [r for r in cohort if r["group"] == key]
+    def window_counts(part):
         mature = [r for r in part if instant(r["opened_at"]) + WINDOW <= now]
         successes = sum(1 for r in mature if outcomes[r["pr"]]["merged_at"] and
                         instant(outcomes[r["pr"]]["merged_at"]) <= instant(r["opened_at"]) + WINDOW)
+        return successes, len(mature)
+
+    rates = {}
+    for key, name in GROUPS.items():
+        part = [r for r in cohort if r["group"] == key]
+        successes, mature = window_counts(part)
         if mature:
-            rates[key] = successes / len(mature)
+            rates[key] = successes / mature
         rate = f"{rates[key]:.1%}" if mature else "—"
-        lines.append(f"| {name} | {len(mature)} | {successes} | {rate} | {len(part) - len(mature)} |")
+        lines.append(f"| {name} | {mature} | {successes} | {rate} | {len(part) - mature} |")
     if len(rates) == 2:
         lines += ["", f"Разница долей (с отметкой минус без отметки) — "
                       f"{100 * (rates['yes'] - rates['no']):+.1f} процентного пункта."]
     else:
         lines += ["", "Для сравнения долей нужно хотя бы одно полное окно наблюдения в каждой группе."]
     lines += ["", "## Состав выборки", "",
-              "| Подвыборка | С отметкой, влиты / всего | Без отметки, влиты / всего |",
-              "|---|---:|---:|"]
+              "В колонках за 30 суток знаменатель включает только PR с полным окном наблюдения.", "",
+              "| Подвыборка | С отметкой, сейчас | Без отметки, сейчас | С отметкой, за 30 суток | Без отметки, за 30 суток |",
+              "|---|---:|---:|---:|---:|"]
     for name, part in (
         ("Исторические PR", [r for r in cohort if r["phase"] == "historical"]),
         ("Новые PR", [r for r in cohort if r["phase"] == "prospective"]),
         ("Группа совпадает с отметкой при открытии", [r for r in cohort if r["group"] == r["opening_label"]]),
         ("Репозитории от 1 000 звёзд при регистрации", [r for r in cohort if int(r["stars_at_entry"]) >= MIN_STARS]),
     ):
-        cells = []
+        current, fixed_window = [], []
         for key in GROUPS:
             arm = [r for r in part if r["group"] == key]
-            cells.append(f"{states(arm)['MERGED']} / {len(arm)}" if arm else "—")
-        lines.append(f"| {name} | {' | '.join(cells)} |")
+            current.append(f"{states(arm)['MERGED']} / {len(arm)}" if arm else "—")
+            successes, mature = window_counts(arm)
+            fixed_window.append(f"{successes} / {mature}" if mature else "—")
+        lines.append(f"| {name} | {' | '.join(current + fixed_window)} |")
     lines += ["", "В группе с отметкой есть один исторический PR, где упоминание впервые появилось "
                   "в коммите после открытия. Строка о совпадении групп исключает этот случай.",
-              "", "[Реестр PR](data/registry.csv) · [Снимок исходов](data/outcomes.json) · "
+              "", "## Публичные PR", "",
+              "| PR | Подача, UTC | Атрибуция | Статус |",
+              "|---|---|---|---|"]
+    state_text = {"MERGED": "Влит", "CLOSED": "Закрыт без слияния", "OPEN": "Открыт"}
+    for row in sorted(cohort, key=lambda r: (r["opened_at"], r["pr"]), reverse=True):
+        url = row["pr"]
+        owner, repo, number = PR_URL.fullmatch(url).groups()
+        exposure = "При открытии" if row["opening_label"] == "yes" else "Без отметки при открытии"
+        if row["group"] != row["opening_label"]:
+            exposure = "В более позднем коммите"
+        lines.append(f"| [{owner}/{repo} #{number}]({url}) | {row['opened_at'][:10]} | "
+                     f"{exposure} | {state_text[outcomes[url]['state']]} |")
+    lines += ["", "[Реестр PR](data/registry.csv) · [Снимок исходов](data/outcomes.json) · "
                   "[Протокол исследования](PROTOCOL.md)", ""]
     return "\n".join(lines)
 
