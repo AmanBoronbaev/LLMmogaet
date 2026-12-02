@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T17:56:54Z",
+  "as_of": "2026-12-02T18:00:38Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -132,6 +132,11 @@
       "merged_at": null
     },
     "https://github.com/d3/d3-hierarchy/pull/223": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/d3/d3/pull/4165": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
