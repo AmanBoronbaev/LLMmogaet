@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:18:41Z",
+  "as_of": "2026-12-02T18:19:41Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -167,6 +167,11 @@
       "merged_at": null
     },
     "https://github.com/guptarohit/asciigraph/pull/93": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/skip2/go-qrcode/pull/73": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
