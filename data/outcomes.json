@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:13:19Z",
+  "as_of": "2026-12-02T19:14:17Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -452,6 +452,11 @@
       "merged_at": null
     },
     "https://github.com/scijs/ndarray/pull/53": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/alexei/sprintf.js/pull/255": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
