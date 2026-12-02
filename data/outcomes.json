@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T17:31:17Z",
+  "as_of": "2026-12-02T17:31:55Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -102,6 +102,11 @@
       "merged_at": null
     },
     "https://github.com/rust-unofficial/patterns/pull/498": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/rust-lang/rust-by-example/pull/2051": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
