@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:20:02Z",
+  "as_of": "2026-12-02T19:21:35Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -487,6 +487,11 @@
       "merged_at": null
     },
     "https://github.com/python-openxml/python-docx/pull/1656": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/bitflags/bitflags/pull/502": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
