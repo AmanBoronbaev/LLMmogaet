@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:50:45Z",
+  "as_of": "2026-12-02T18:51:12Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -302,6 +302,11 @@
       "merged_at": null
     },
     "https://github.com/g-truc/glm/pull/1470": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/mathnet/mathnet-numerics/pull/1163": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
