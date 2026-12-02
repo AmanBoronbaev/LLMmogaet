@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:44:50Z",
+  "as_of": "2026-12-02T18:45:15Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -232,6 +232,11 @@
       "merged_at": null
     },
     "https://github.com/dimforge/nalgebra/pull/1636": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/fogleman/ln/pull/28": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
