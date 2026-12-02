@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:53:12Z",
+  "as_of": "2026-12-02T18:53:38Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -322,6 +322,11 @@
       "merged_at": null
     },
     "https://github.com/gocarina/gocsv/pull/329": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/shopspring/decimal/pull/491": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
