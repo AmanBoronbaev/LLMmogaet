@@ -1,0 +1,27 @@
+pr,timestamp_utc,kind,source_url,source_id,observation
+https://github.com/XRPLF/xrpl-go/pull/488,2026-11-20T15:17:15Z,commit,https://github.com/XRPLF/xrpl-go/commit/c8ade3a6d284d95cd6c8e38d8cf76d4e80c33f60,c8ade3a6d284d95cd6c8e38d8cf76d4e80c33f60,Assisted-by: OpenAI Codex
+https://github.com/XRPLF/xrpl-go/pull/488,2026-11-20T15:18:20Z,body_revision,https://github.com/XRPLF/xrpl-go/pull/488,UCE_lAHOMmZe688AAAABhEeQBs8AAAABMtUO8A,Codex attribution present
+https://github.com/XRPLF/xrpl-go/pull/488,2026-11-20T15:30:34Z,commit,https://github.com/XRPLF/xrpl-go/commit/f5056a064de240cb744669e927ffb81a829a3aa2,f5056a064de240cb744669e927ffb81a829a3aa2,Assisted-by: OpenAI Codex
+https://github.com/XRPLF/xrpl-go/pull/488,2026-11-20T16:33:35Z,body_revision,https://github.com/XRPLF/xrpl-go/pull/488,UCE_lAHOMmZe688AAAABhEeQBs8AAAABMtUO9w,Codex attribution absent
+https://github.com/XRPLF/xrpl-go/pull/488,2026-11-21T09:39:31Z,body_revision,https://github.com/XRPLF/xrpl-go/pull/488,UCE_lAHOMmZe688AAAABhEeQBs8AAAABM5p5eA,Codex attribution present
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-18T14:26:12Z,commit,https://github.com/akubera/bigdecimal-rs/commit/37ab2800b6bce79f7332f24bf088ea0e0a9d8c2e,37ab2800b6bce79f7332f24bf088ea0e0a9d8c2e,Assisted-by: OpenAI Codex
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-18T14:38:09Z,body_revision,https://github.com/akubera/bigdecimal-rs/pull/176,UCE_lAHOBTMnQs8AAAABgZ32a88AAAABMrwUgg,Codex attribution present
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-20T13:24:06Z,commit,https://github.com/akubera/bigdecimal-rs/commit/2174d0626adcbecd55849a737a933a2d14ccbb61,2174d0626adcbecd55849a737a933a2d14ccbb61,Assisted-by: OpenAI Codex
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-20T15:07:28Z,body_revision,https://github.com/akubera/bigdecimal-rs/pull/176,UCE_lAHOBTMnQs8AAAABgZ32a88AAAABMrwUhw,Codex attribution present
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-20T16:32:32Z,body_revision,https://github.com/akubera/bigdecimal-rs/pull/176,UCE_lAHOBTMnQs8AAAABgZ32a88AAAABMtTAPw,Codex attribution absent
+https://github.com/akubera/bigdecimal-rs/pull/176,2026-11-21T09:39:22Z,body_revision,https://github.com/akubera/bigdecimal-rs/pull/176,UCE_lAHOBTMnQs8AAAABgZ32a88AAAABM5p0zA,Codex attribution present
+https://github.com/apache/arrow/pull/55772,2026-11-25T01:48:20Z,body_revision,https://github.com/apache/arrow/pull/55772,UCE_lAHOAxgDSc8AAAABiRu0HM8AAAABPCgprQ,"writing = AI, review = AI"
+https://github.com/apache/arrow/pull/55772,2026-11-27T23:09:57Z,maintainer_comment,https://github.com/apache/arrow/pull/55772#issuecomment-7229923676,,Project AI guidelines cited at closure; personal review and testing requested.
+https://github.com/apache/arrow/pull/55772,2026-11-28T13:13:25Z,body_revision,https://github.com/apache/arrow/pull/55772,UCE_lAHOAxgDSc8AAAABiRu0HM8AAAABPCgpsA,"writing = Human + AI, review = AI"
+https://github.com/apache/arrow/pull/55772,2026-11-28T13:13:28Z,body_revision,https://github.com/apache/arrow/pull/55772,UCE_lAHOAxgDSc8AAAABiRu0HM8AAAABPCgrNw,"writing = Human, review = AI"
+https://github.com/ethereum/eth-utils/pull/342,2026-11-20T14:38:32Z,commit,https://github.com/ethereum/eth-utils/commit/ebf9db4101979f3eeb78a5d1b9e4cc39786b2ba0,ebf9db4101979f3eeb78a5d1b9e4cc39786b2ba0,Assisted-by: OpenAI Codex
+https://github.com/near/borsh-rs/pull/414,2026-11-18T15:11:29Z,commit,https://github.com/near/borsh-rs/commit/35774fb08391c883744485ff587bcc457b5d0b60,35774fb08391c883744485ff587bcc457b5d0b60,Assisted-by: OpenAI Codex
+https://github.com/near/borsh-rs/pull/414,2026-11-18T15:17:11Z,body_revision,https://github.com/near/borsh-rs/pull/414,UCE_lAHOEtQHYs8AAAABganX0M8AAAABMtTAXg,Codex attribution present
+https://github.com/near/borsh-rs/pull/414,2026-11-20T16:32:32Z,body_revision,https://github.com/near/borsh-rs/pull/414,UCE_lAHOEtQHYs8AAAABganX0M8AAAABMtTAZQ,Codex attribution absent
+https://github.com/near/borsh-rs/pull/414,2026-11-21T09:39:22Z,body_revision,https://github.com/near/borsh-rs/pull/414,UCE_lAHOEtQHYs8AAAABganX0M8AAAABM5p08A,Codex attribution present
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-20T15:17:15Z,commit,https://github.com/parquet-go/parquet-go/commit/9268a794fa315ff71c31f38351ef12445c5ec8c9,9268a794fa315ff71c31f38351ef12445c5ec8c9,Assisted-by: OpenAI Codex
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-20T15:18:20Z,body_revision,https://github.com/parquet-go/parquet-go/pull/701,UCE_lAHOJ6zgLM8AAAABhEeQQc8AAAABMtTAZg,Codex attribution present
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-20T15:23:44Z,commit,https://github.com/parquet-go/parquet-go/commit/59a125576fcbba6be93fd07236f2c5d62d7b5aa9,59a125576fcbba6be93fd07236f2c5d62d7b5aa9,Assisted-by: OpenAI Codex
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-20T16:32:32Z,body_revision,https://github.com/parquet-go/parquet-go/pull/701,UCE_lAHOJ6zgLM8AAAABhEeQQc8AAAABMtTAag,Codex attribution absent
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-21T09:39:22Z,body_revision,https://github.com/parquet-go/parquet-go/pull/701,UCE_lAHOJ6zgLM8AAAABhEeQQc8AAAABM5p02g,Codex attribution present
+https://github.com/parquet-go/parquet-go/pull/701,2026-11-21T21:35:04Z,squash_commit,https://github.com/parquet-go/parquet-go/commit/7086df1f2eb39c7b71e1824ee38639d1be6507ae,7086df1f2eb39c7b71e1824ee38639d1be6507ae,Codex attribution retained in the upstream squash commit

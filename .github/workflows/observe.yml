@@ -1,0 +1,37 @@
+name: Update study observations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: study-observations
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    if: github.repository == 'AmanBoronbaev/LLMmogaet' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test cutoff and enrollment rules
+        run: python3 -m unittest -q
+      - name: Fetch registered PRs and calculate outcomes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 study.py refresh
+      - name: Verify the report against the stored observations
+        run: python3 study.py report | diff -u RESULTS.md -
+      - name: Record the snapshot
+        run: |
+          git add data/registry.csv data/outcomes.json RESULTS.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public pull request observations'
+          git push

@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-02T15:21:19Z",
+  "outcomes": {
+    "https://github.com/akubera/bigdecimal-rs/pull/176": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/near/borsh-rs/pull/414": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/ethereum/eth-utils/pull/342": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/XRPLF/xrpl-go/pull/488": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/parquet-go/parquet-go/pull/701": {
+      "state": "MERGED",
+      "closed_at": "2026-11-21T21:35:05Z",
+      "merged_at": "2026-11-21T21:35:05Z"
+    },
+    "https://github.com/apache/arrow/pull/55772": {
+      "state": "CLOSED",
+      "closed_at": "2026-11-27T23:09:57Z",
+      "merged_at": null
+    }
+  }
+}

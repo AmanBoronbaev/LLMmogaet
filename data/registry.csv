@@ -1,0 +1,7 @@
+pr,phase,opened_at,stars_at_entry,checked_at_entry,group,opening_label,source,opening_revision_id
+https://github.com/akubera/bigdecimal-rs/pull/176,historical,2026-11-18T14:38:09Z,415,2026-12-02T15:12:30Z,yes,yes,opening author statement,UCE_lAHOBTMnQs8AAAABgZ32a88AAAABMrwUgg
+https://github.com/near/borsh-rs/pull/414,historical,2026-11-18T15:17:11Z,435,2026-12-02T15:12:28Z,yes,yes,opening author statement,UCE_lAHOEtQHYs8AAAABganX0M8AAAABMtTAXg
+https://github.com/ethereum/eth-utils/pull/342,historical,2026-11-18T19:39:49Z,334,2026-12-02T15:12:28Z,yes,no,later commit: https://github.com/ethereum/eth-utils/commit/ebf9db4101979f3eeb78a5d1b9e4cc39786b2ba0,UCE_lAHOBNdYfc8AAAABgfRB588AAAABMrwbhw
+https://github.com/XRPLF/xrpl-go/pull/488,historical,2026-11-20T15:18:20Z,25,2026-12-02T15:12:28Z,yes,yes,opening author statement,UCE_lAHOMmZe688AAAABhEeQBs8AAAABMtUO8A
+https://github.com/parquet-go/parquet-go/pull/701,historical,2026-11-20T15:18:20Z,806,2026-12-02T15:12:24Z,yes,yes,opening author statement,UCE_lAHOJ6zgLM8AAAABhEeQQc8AAAABMtTAZg
+https://github.com/apache/arrow/pull/55772,historical,2026-11-25T01:48:20Z,17401,2026-12-02T15:12:20Z,yes,yes,opening template: AI writing and review,UCE_lAHOAxgDSc8AAAABiRu0HM8AAAABPCgprQ
