@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T15:21:19Z",
+  "as_of": "2026-12-02T15:33:56Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -29,6 +29,11 @@
     "https://github.com/apache/arrow/pull/55772": {
       "state": "CLOSED",
       "closed_at": "2026-11-27T23:09:57Z",
+      "merged_at": null
+    },
+    "https://github.com/gonum/plot/pull/810": {
+      "state": "OPEN",
+      "closed_at": null,
       "merged_at": null
     }
   }
