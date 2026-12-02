@@ -5,6 +5,7 @@ import csv
 import json
 import re
 import subprocess
+import time
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -58,8 +59,15 @@ def write_csv(path, rows):
 
 
 def api(*args):
-    result = subprocess.run(["gh", "api", *args], check=True, stdout=subprocess.PIPE, text=True)
-    return json.loads(result.stdout)
+    command = ["gh", "api", *args]
+    transient_errors = ("eof", "connection reset", "timed out", "timeout", "http 502", "http 503", "http 504")
+    for attempt in range(3):
+        result = subprocess.run(command, capture_output=True, text=True)
+        if result.returncode == 0:
+            return json.loads(result.stdout)
+        if attempt == 2 or not any(reason in result.stderr.lower() for reason in transient_errors):
+            raise RuntimeError(f"GitHub API request failed: {result.stderr.strip()}")
+        time.sleep(2 ** attempt)
 
 
 def fetch(urls, *, opening=False):

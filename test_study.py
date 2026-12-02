@@ -1,4 +1,6 @@
 import unittest
+from subprocess import CompletedProcess
+from unittest.mock import patch
 
 import study
 
@@ -11,6 +13,18 @@ def entry(number, group="no", opened="2026-12-03T00:00:00Z"):
 
 
 class StudyTests(unittest.TestCase):
+    def test_api_retries_a_dropped_connection_but_reports_a_denied_request(self):
+        dropped = CompletedProcess([], 1, "", 'Post "https://api.github.com/graphql": EOF')
+        success = CompletedProcess([], 0, '{"data": {}}', "")
+        denied = CompletedProcess([], 1, "", "HTTP 403: Forbidden")
+        with patch("study.subprocess.run", side_effect=[dropped, success, denied]) as run:
+            with patch("study.time.sleep") as sleep:
+                self.assertEqual(study.api("graphql"), {"data": {}})
+                with self.assertRaisesRegex(RuntimeError, "403"):
+                    study.api("graphql")
+        self.assertEqual(run.call_count, 3)
+        sleep.assert_called_once_with(1)
+
     def test_closed_and_late_merges_are_distinct_from_30_day_merges(self):
         rows = [entry(1), entry(2), entry(3), entry(4, opened="2027-01-03T00:00:00Z")]
         states = [
