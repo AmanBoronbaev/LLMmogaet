@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:04:26Z",
+  "as_of": "2026-12-02T19:04:54Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -412,6 +412,11 @@
       "merged_at": null
     },
     "https://github.com/krisk/Fuse/pull/871": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/Masterminds/semver/pull/332": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
