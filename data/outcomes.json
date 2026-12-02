@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:02:19Z",
+  "as_of": "2026-12-02T18:06:33Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -142,6 +142,11 @@
       "merged_at": null
     },
     "https://github.com/blang/semver/pull/90": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/montanaflynn/stats/pull/167": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
