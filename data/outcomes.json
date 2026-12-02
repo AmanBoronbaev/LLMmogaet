@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T18:52:17Z",
+  "as_of": "2026-12-02T18:52:41Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -312,6 +312,11 @@
       "merged_at": null
     },
     "https://github.com/jazzband/tablib/pull/766": {
+      "state": "OPEN",
+      "closed_at": null,
+      "merged_at": null
+    },
+    "https://github.com/yaronn/blessed-contrib/pull/252": {
       "state": "OPEN",
       "closed_at": null,
       "merged_at": null
