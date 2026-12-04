@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T19:23:54Z",
+  "as_of": "2026-12-04T06:44:01Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -17,9 +17,9 @@
       "merged_at": null
     },
     "https://github.com/XRPLF/xrpl-go/pull/488": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T21:35:19Z",
+      "merged_at": "2026-12-03T21:35:19Z"
     },
     "https://github.com/parquet-go/parquet-go/pull/701": {
       "state": "MERGED",
@@ -67,14 +67,14 @@
       "merged_at": null
     },
     "https://github.com/d3/d3-geo/pull/301": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T09:08:14Z",
+      "merged_at": "2026-12-03T09:08:14Z"
     },
     "https://github.com/observablehq/plot/pull/2491": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T09:15:22Z",
+      "merged_at": "2026-12-03T09:15:22Z"
     },
     "https://github.com/mmcloughlin/avo/pull/504": {
       "state": "OPEN",
@@ -92,9 +92,9 @@
       "merged_at": null
     },
     "https://github.com/libgit2/pygit2/pull/1512": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-02T19:38:19Z",
+      "merged_at": "2026-12-02T19:38:19Z"
     },
     "https://github.com/javascript-tutorial/ru.javascript.info/pull/2209": {
       "state": "OPEN",
@@ -117,9 +117,9 @@
       "merged_at": null
     },
     "https://github.com/boyter/scc/pull/832": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-02T19:47:17Z",
+      "merged_at": "2026-12-02T19:47:17Z"
     },
     "https://github.com/mmcgrana/gobyexample/pull/686": {
       "state": "OPEN",
@@ -187,9 +187,9 @@
       "merged_at": null
     },
     "https://github.com/llgcode/draw2d/pull/199": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T13:15:46Z",
+      "merged_at": "2026-12-03T13:15:46Z"
     },
     "https://github.com/bits-and-blooms/bloom/pull/120": {
       "state": "OPEN",
@@ -227,9 +227,9 @@
       "merged_at": null
     },
     "https://github.com/mourner/flatbush/pull/78": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T10:00:56Z",
+      "merged_at": "2026-12-03T10:00:56Z"
     },
     "https://github.com/dimforge/nalgebra/pull/1636": {
       "state": "OPEN",
@@ -422,14 +422,14 @@
       "merged_at": null
     },
     "https://github.com/graphology/graphology/pull/565": {
-      "state": "OPEN",
-      "closed_at": null,
+      "state": "CLOSED",
+      "closed_at": "2026-12-03T08:41:20Z",
       "merged_at": null
     },
     "https://github.com/console-rs/indicatif/pull/870": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T09:56:45Z",
+      "merged_at": "2026-12-03T09:56:45Z"
     },
     "https://github.com/p-ranav/indicators/pull/163": {
       "state": "OPEN",
@@ -452,9 +452,9 @@
       "merged_at": null
     },
     "https://github.com/scijs/ndarray/pull/53": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-03T18:44:59Z",
+      "merged_at": "2026-12-03T18:44:59Z"
     },
     "https://github.com/alexei/sprintf.js/pull/255": {
       "state": "OPEN",

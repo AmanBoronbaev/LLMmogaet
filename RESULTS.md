@@ -1,15 +1,15 @@
 # Слияния по группам
 
-Срез GitHub на 2026-12-02 в 19:23:54 UTC. В выборке **100 из 100 PR**, репозиториев — 99.
+Срез GitHub на 2026-12-04 в 06:44:01 UTC. В выборке **100 из 100 PR**, репозиториев — 99.
 
 В дополнительной серии опубликовано **50 из 50 PR** в разных проектах. Серия включает код, тесты и документацию начиная с Gonum #811.
 
 | Группа исследования | PR | Влиты | Закрыты без слияния | Открыты | Влиты к дате среза | До 50 |
 |---|---:|---:|---:|---:|---:|---:|
-| С отметкой | 50 | 1 | 1 | 48 | 2.0% | 0 |
-| Без отметки | 50 | 0 | 0 | 50 | 0.0% | 0 |
+| С отметкой | 50 | 6 | 1 | 43 | 12.0% | 0 |
+| Без отметки | 50 | 4 | 1 | 45 | 8.0% | 0 |
 
-Влито **1**, открыто **98**, закрыто без слияния **1**. Возраст открытых PR различается.
+Влито **10**, открыто **88**, закрыто без слияния **2**. Возраст открытых PR различается.
 
 ## Слияние за первые 30 суток
 
@@ -26,10 +26,10 @@
 
 | Подвыборка | С отметкой, сейчас | Без отметки, сейчас | С отметкой, за 30 суток | Без отметки, за 30 суток |
 |---|---:|---:|---:|---:|
-| Исторические PR | 1 / 6 | — | — | — |
-| Новые PR | 0 / 44 | 0 / 50 | — | — |
-| Группа совпадает с отметкой при открытии | 1 / 49 | 0 / 50 | — | — |
-| Репозитории от 1 000 звёзд при регистрации | 0 / 45 | 0 / 50 | — | — |
+| Исторические PR | 2 / 6 | — | — | — |
+| Новые PR | 4 / 44 | 4 / 50 | — | — |
+| Группа совпадает с отметкой при открытии | 6 / 49 | 4 / 50 | — | — |
+| Репозитории от 1 000 звёзд при регистрации | 4 / 45 | 4 / 50 | — | — |
 
 В группе с отметкой есть один исторический PR, где упоминание впервые появилось в коммите после открытия. Строка о совпадении групп исключает этот случай.
 
@@ -46,13 +46,13 @@
 | [petgraph/petgraph #1098](https://github.com/petgraph/petgraph/pull/1098) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [caolan/async #2150](https://github.com/caolan/async/pull/2150) | 2026-12-02 | При открытии | Открыт |
 | [alexei/sprintf.js #255](https://github.com/alexei/sprintf.js/pull/255) | 2026-12-02 | При открытии | Открыт |
-| [scijs/ndarray #53](https://github.com/scijs/ndarray/pull/53) | 2026-12-02 | Без отметки при открытии | Открыт |
+| [scijs/ndarray #53](https://github.com/scijs/ndarray/pull/53) | 2026-12-02 | Без отметки при открытии | Влит |
 | [kurtmckee/feedparser #624](https://github.com/kurtmckee/feedparser/pull/624) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [jaraco/inflect #329](https://github.com/jaraco/inflect/pull/329) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [rough-stuff/rough #240](https://github.com/rough-stuff/rough/pull/240) | 2026-12-02 | При открытии | Открыт |
 | [p-ranav/indicators #163](https://github.com/p-ranav/indicators/pull/163) | 2026-12-02 | При открытии | Открыт |
-| [console-rs/indicatif #870](https://github.com/console-rs/indicatif/pull/870) | 2026-12-02 | Без отметки при открытии | Открыт |
-| [graphology/graphology #565](https://github.com/graphology/graphology/pull/565) | 2026-12-02 | Без отметки при открытии | Открыт |
+| [console-rs/indicatif #870](https://github.com/console-rs/indicatif/pull/870) | 2026-12-02 | Без отметки при открытии | Влит |
+| [graphology/graphology #565](https://github.com/graphology/graphology/pull/565) | 2026-12-02 | Без отметки при открытии | Закрыт без слияния |
 | [Masterminds/semver #332](https://github.com/Masterminds/semver/pull/332) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [krisk/Fuse #871](https://github.com/krisk/Fuse/pull/871) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [fogleman/gg #211](https://github.com/fogleman/gg/pull/211) | 2026-12-02 | При открытии | Открыт |
@@ -91,7 +91,7 @@
 | [davidmerfield/randomColor #170](https://github.com/davidmerfield/randomColor/pull/170) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [fogleman/ln #28](https://github.com/fogleman/ln/pull/28) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [dimforge/nalgebra #1636](https://github.com/dimforge/nalgebra/pull/1636) | 2026-12-02 | При открытии | Открыт |
-| [mourner/flatbush #78](https://github.com/mourner/flatbush/pull/78) | 2026-12-02 | Без отметки при открытии | Открыт |
+| [mourner/flatbush #78](https://github.com/mourner/flatbush/pull/78) | 2026-12-02 | Без отметки при открытии | Влит |
 | [scanny/python-pptx #1160](https://github.com/scanny/python-pptx/pull/1160) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [jmespath/jmespath.py #402](https://github.com/jmespath/jmespath.py/pull/402) | 2026-12-02 | При открытии | Открыт |
 | [rustgd/cgmath #568](https://github.com/rustgd/cgmath/pull/568) | 2026-12-02 | При открытии | Открыт |
@@ -99,7 +99,7 @@
 | [rust-lang/async-book #276](https://github.com/rust-lang/async-book/pull/276) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [SCons/scons #4973](https://github.com/SCons/scons/pull/4973) | 2026-12-02 | При открытии | Открыт |
 | [bits-and-blooms/bloom #120](https://github.com/bits-and-blooms/bloom/pull/120) | 2026-12-02 | Без отметки при открытии | Открыт |
-| [llgcode/draw2d #199](https://github.com/llgcode/draw2d/pull/199) | 2026-12-02 | При открытии | Открыт |
+| [llgcode/draw2d #199](https://github.com/llgcode/draw2d/pull/199) | 2026-12-02 | При открытии | Влит |
 | [DATA-DOG/go-sqlmock #364](https://github.com/DATA-DOG/go-sqlmock/pull/364) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [cheggaaa/pb #261](https://github.com/cheggaaa/pb/pull/261) | 2026-12-02 | При открытии | Открыт |
 | [skip2/go-qrcode #73](https://github.com/skip2/go-qrcode/pull/73) | 2026-12-02 | Без отметки при открытии | Открыт |
@@ -113,17 +113,17 @@
 | [d3/d3-hierarchy #223](https://github.com/d3/d3-hierarchy/pull/223) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [AlDanial/cloc #1007](https://github.com/AlDanial/cloc/pull/1007) | 2026-12-02 | При открытии | Открыт |
 | [mmcgrana/gobyexample #686](https://github.com/mmcgrana/gobyexample/pull/686) | 2026-12-02 | Без отметки при открытии | Открыт |
-| [boyter/scc #832](https://github.com/boyter/scc/pull/832) | 2026-12-02 | При открытии | Открыт |
+| [boyter/scc #832](https://github.com/boyter/scc/pull/832) | 2026-12-02 | При открытии | Влит |
 | [XAMPPRocky/tokei #1403](https://github.com/XAMPPRocky/tokei/pull/1403) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [rust-lang/rust-by-example #2051](https://github.com/rust-lang/rust-by-example/pull/2051) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [rust-unofficial/patterns #498](https://github.com/rust-unofficial/patterns/pull/498) | 2026-12-02 | При открытии | Открыт |
 | [javascript-tutorial/ru.javascript.info #2209](https://github.com/javascript-tutorial/ru.javascript.info/pull/2209) | 2026-12-02 | Без отметки при открытии | Открыт |
-| [libgit2/pygit2 #1512](https://github.com/libgit2/pygit2/pull/1512) | 2026-12-02 | При открытии | Открыт |
+| [libgit2/pygit2 #1512](https://github.com/libgit2/pygit2/pull/1512) | 2026-12-02 | При открытии | Влит |
 | [Turfjs/turf #3214](https://github.com/Turfjs/turf/pull/3214) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [progit/progit2 #2100](https://github.com/progit/progit2/pull/2100) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [mmcloughlin/avo #504](https://github.com/mmcloughlin/avo/pull/504) | 2026-12-02 | При открытии | Открыт |
-| [observablehq/plot #2491](https://github.com/observablehq/plot/pull/2491) | 2026-12-02 | Без отметки при открытии | Открыт |
-| [d3/d3-geo #301](https://github.com/d3/d3-geo/pull/301) | 2026-12-02 | При открытии | Открыт |
+| [observablehq/plot #2491](https://github.com/observablehq/plot/pull/2491) | 2026-12-02 | Без отметки при открытии | Влит |
+| [d3/d3-geo #301](https://github.com/d3/d3-geo/pull/301) | 2026-12-02 | При открытии | Влит |
 | [paulmach/orb #196](https://github.com/paulmach/orb/pull/196) | 2026-12-02 | Без отметки при открытии | Открыт |
 | [emirpasic/gods #301](https://github.com/emirpasic/gods/pull/301) | 2026-12-02 | При открытии | Открыт |
 | [pterm/pterm #838](https://github.com/pterm/pterm/pull/838) | 2026-12-02 | Без отметки при открытии | Открыт |
@@ -133,7 +133,7 @@
 | [gonum/plot #810](https://github.com/gonum/plot/pull/810) | 2026-12-02 | При открытии | Открыт |
 | [apache/arrow #55772](https://github.com/apache/arrow/pull/55772) | 2026-11-25 | При открытии | Закрыт без слияния |
 | [parquet-go/parquet-go #701](https://github.com/parquet-go/parquet-go/pull/701) | 2026-11-20 | При открытии | Влит |
-| [XRPLF/xrpl-go #488](https://github.com/XRPLF/xrpl-go/pull/488) | 2026-11-20 | При открытии | Открыт |
+| [XRPLF/xrpl-go #488](https://github.com/XRPLF/xrpl-go/pull/488) | 2026-11-20 | При открытии | Влит |
 | [ethereum/eth-utils #342](https://github.com/ethereum/eth-utils/pull/342) | 2026-11-18 | В более позднем коммите | Открыт |
 | [near/borsh-rs #414](https://github.com/near/borsh-rs/pull/414) | 2026-11-18 | При открытии | Открыт |
 | [akubera/bigdecimal-rs #176](https://github.com/akubera/bigdecimal-rs/pull/176) | 2026-11-18 | При открытии | Открыт |
