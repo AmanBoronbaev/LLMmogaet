@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T06:44:01Z",
+  "as_of": "2026-12-05T15:48:59Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -162,9 +162,9 @@
       "merged_at": null
     },
     "https://github.com/mozman/ezdxf/pull/1498": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-04T12:40:29Z",
+      "merged_at": "2026-12-04T12:40:29Z"
     },
     "https://github.com/guptarohit/asciigraph/pull/93": {
       "state": "OPEN",
@@ -287,9 +287,9 @@
       "merged_at": null
     },
     "https://github.com/lunarmodules/Penlight/pull/544": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-04T14:34:28Z",
+      "merged_at": "2026-12-04T14:34:28Z"
     },
     "https://github.com/bjornharrtell/jsts/pull/539": {
       "state": "OPEN",
