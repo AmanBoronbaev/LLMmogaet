@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T15:48:59Z",
+  "as_of": "2026-12-06T15:49:50Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -127,9 +127,9 @@
       "merged_at": null
     },
     "https://github.com/AlDanial/cloc/pull/1007": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-05T18:51:10Z",
+      "merged_at": "2026-12-05T18:51:10Z"
     },
     "https://github.com/d3/d3-hierarchy/pull/223": {
       "state": "OPEN",
@@ -197,9 +197,9 @@
       "merged_at": null
     },
     "https://github.com/SCons/scons/pull/4973": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-06T03:01:55Z",
+      "merged_at": "2026-12-06T03:01:55Z"
     },
     "https://github.com/rust-lang/async-book/pull/276": {
       "state": "OPEN",
