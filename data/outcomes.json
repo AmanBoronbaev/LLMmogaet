@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T19:57:22Z",
+  "as_of": "2026-12-08T18:50:13Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -392,9 +392,9 @@
       "merged_at": null
     },
     "https://github.com/martinblech/xmltodict/pull/448": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-07T22:15:07Z",
+      "merged_at": "2026-12-07T22:15:07Z"
     },
     "https://github.com/rust-ndarray/ndarray/pull/1632": {
       "state": "OPEN",
