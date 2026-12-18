@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T13:31:39Z",
+  "as_of": "2026-12-18T13:04:24Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -62,9 +62,9 @@
       "merged_at": null
     },
     "https://github.com/paulmach/orb/pull/196": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-17T21:44:08Z",
+      "merged_at": "2026-12-17T21:44:08Z"
     },
     "https://github.com/d3/d3-geo/pull/301": {
       "state": "MERGED",
