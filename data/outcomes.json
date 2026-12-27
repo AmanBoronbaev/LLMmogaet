@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T13:29:17Z",
+  "as_of": "2026-12-27T13:42:08Z",
   "outcomes": {
     "https://github.com/akubera/bigdecimal-rs/pull/176": {
       "state": "OPEN",
@@ -497,9 +497,9 @@
       "merged_at": null
     },
     "https://github.com/Razaekel/noise-rs/pull/375": {
-      "state": "OPEN",
-      "closed_at": null,
-      "merged_at": null
+      "state": "MERGED",
+      "closed_at": "2026-12-26T19:37:34Z",
+      "merged_at": "2026-12-26T19:37:34Z"
     }
   }
 }
