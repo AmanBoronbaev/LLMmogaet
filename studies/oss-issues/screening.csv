@@ -1,0 +1,2 @@
+candidate_id,repo,screened_at_utc,stars_observed,topic,status,evidence,next_action
+S-001,parquet-go/parquet-go,2026-12-29T19:58:00Z,812,project eligibility,out_of_scope,https://api.github.com/repos/parquet-go/parquet-go,No filing: below the preregistered 1000-star threshold; prior project work is not a new issue
