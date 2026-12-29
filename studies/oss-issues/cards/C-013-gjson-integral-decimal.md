@@ -21,7 +21,7 @@ On v1.22.2 and master 7d337541863e (Go 1.27.5), Int()/Uint() lose precision for 
 
 ```go
 for _, s := range []string{"9007199254740993", "9007199254740993.0", "9.007199254740993e15"} {
-    r := gjson.Get("{\\"n\\":"+s+"}", "n")
+    r := gjson.Get("{\"n\":"+s+"}", "n")
     fmt.Println(s, r.Int(), r.Uint())
 }
 ```
