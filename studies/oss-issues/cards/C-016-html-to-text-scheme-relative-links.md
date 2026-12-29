@@ -56,3 +56,6 @@ Disclosure: Found, executed, checked for duplicates and drafted with OpenAI Astr
 
 
 **Verified submission:** [html-to-text #334](https://github.com/html-to-text/node-html-to-text/issues/334), 2026-12-29T21:30:14Z. Author AmanBoronbaev; explicit AI assistance; open, 0 comments when verified. Not a maintainer-confirmed defect yet.
+
+
+**Последующее наблюдение:** в 21:41:25 UTC member KillyMXI оставил [короткое положительное acknowledgement](https://github.com/html-to-text/node-html-to-text/issues/334#issuecomment-8200776267) (“Good catch, thanks for the report.”). Issue всё ещё open, не заявляем подтверждённого исправления или отдельного substantive response на основании одной благодарности. Отдельная строка outcome в events.csv не добавлена.
