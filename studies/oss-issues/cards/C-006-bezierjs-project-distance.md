@@ -1,12 +1,12 @@
 # C-006 — Bezier.js projected point and distance disagree at an endpoint
 
-**Status:** ready for review, not submitted. 2026-12-29T20:31:07.432Z. 1,879 stars observed. Actual Node.js 24.24.0 npm bezier-js 6.1.4 and [HEAD 4e767299184ab4079dc8d7c970020103db14f431](https://github.com/Pomax/bezierjs/blob/4e767299184ab4079dc8d7c970020103db14f431/src/bezier.js#L274-L302). [Minimal reproduction](../repros/bezierjs_project_distance.cjs).
+**Status:** submitted with owner approval. 2026-12-29T20:31:07.432Z. 1,879 stars observed. Actual Node.js 24.24.0 npm bezier-js 6.1.4 and [HEAD 4e767299184ab4079dc8d7c970020103db14f431](https://github.com/Pomax/bezierjs/blob/4e767299184ab4079dc8d7c970020103db14f431/src/bezier.js#L274-L302). [Minimal reproduction](../repros/bezierjs_project_distance.cjs).
 
 [Maintainer definition #152](https://github.com/Pomax/bezierjs/issues/152): the d property is the projection vector's length. [#199](https://github.com/Pomax/bezierjs/issues/199) proposes allowing unclamped t, not disagreement of d with the default clamped returned point; [#120](https://github.com/Pomax/bezierjs/issues/120) concerns early-exit projection fixed in v2.5.1 and [#115](https://github.com/Pomax/bezierjs/issues/115) concerns older 3D calculation. Searched project/distance, project in title, closest point, mdist, endpoints in issues and PRs across all states.
 
 [Project welcomes issues](https://github.com/Pomax/bezierjs); [maintainer comment on AI disclosure in #225](https://github.com/Pomax/bezierjs/pull/225#issuecomment-7380568827) is directly relevant. A previous contribution is not a blanket exemption. Review the concrete reproducible example and disclose AI.
 
-## Draft (not submitted)
+## Original reviewed draft (before publication)
 
 **project() can report the distance to an extrapolated point rather than the returned endpoint**
 
@@ -21,3 +21,6 @@ Node.js 24.24.0, bezier-js 6.1.4 and current default source at `4e767299184ab407
 The final code at [project()](https://github.com/Pomax/bezierjs/blob/4e767299184ab4079dc8d7c970020103db14f431/src/bezier.js#L274-L302) clamps t after the distance is found. Recomputing distance from the clamped point would preserve consistency. No production incident is claimed.
 
 Disclosure: The issue was identified, reproduced, checked against related reports, and drafted using OpenAI Astra 6.2 AI assistance.
+
+
+**Upstream publication:** [Pomax/bezierjs #226](https://github.com/Pomax/bezierjs/issues/226), 2026-12-29T20:38:01Z. Owner approved. Verified via GitHub API, account AmanBoronbaev, explicit AI disclosure. State open; 0 comments at registration. No maintainer confirmation inferred.
