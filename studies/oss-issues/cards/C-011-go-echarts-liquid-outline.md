@@ -32,3 +32,6 @@ head off 4.9.0 {"show":null,"border8":0,"svgPaths":14}
 Expected: explicit true has the same visible outline as the default; explicit false hides it. Actual: both true and false hide it. The generated option uses `outline:true`, but the documented plugin schema is `outline:{show:true}` ([reference](https://github.com/ecomfe/echarts-liquidfill#outline)). The renderer's lookup of outline.show gives null for the scalar version. Substituting only {show:true} restored the 8-pixel #294D99 border (1 stroke/15 SVG paths). Checked using actual SVG rendering with jsdom and a canvas text-measurement stub, not a native browser screenshot. Suggest adapting the Go mapping to the nested option rather than emitting a plain boolean.
 
 Disclosure: Found, reproduced, checked for duplicates and drafted with OpenAI Astra 6.2 AI assistance, using a standalone example rather than a claimed production incident.
+
+
+**Owner approval:** On 2026-12-29 UTC the owner approved this exact report for submission, including AI disclosure. No external issue is recorded until its real link and time are verified. Latest checks found no exact duplicates; publishing remains pending until authorized GitHub operation succeeds.

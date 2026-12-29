@@ -22,3 +22,6 @@ Actual: 101, 1100. Given the current documentation and [GeoJSON's meter-based he
 Input: [minimal .geojson on study branch](https://raw.githubusercontent.com/AmanBoronbaev/LLMmogaet/study/oss-issues/studies/oss-issues/repros/turf_z_point.geojson). No need to use external Gist. The issue concerns a 3D point; #2190 discusses a different question about 2D inputs.
 
 Disclosure: This case was found, reproduced and drafted with OpenAI Astra 6.2 AI assistance, not from a claimed production incident.
+
+
+**Owner approval:** On 2026-12-29 UTC the owner approved this exact report for submission, including AI disclosure. No external issue is recorded until its real link and time are verified. Latest checks found no exact duplicates; publishing remains pending until authorized GitHub operation succeeds.
