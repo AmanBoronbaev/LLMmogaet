@@ -22,3 +22,4 @@ S-001,parquet-go/parquet-go,2026-12-29T19:58:00Z,812,project eligibility,out_of_
 "S-019","CadQuery/cadquery","2026-12-29T20:11:00Z","6504","Courtyard through a solid and area of upper face","expected_behavior","notes/batch-02.md","Correct volume and face area on tested setup"
 "S-020","mwaskom/seaborn","2026-12-29T20:11:00Z","14171","Render category and numeric charts with pandas 3","expected_behavior","notes/batch-02.md","Five standard plots rendered; no wider compatibility claim"
 "C-003","CadQuery/cadquery","2026-12-29T20:11:00Z","6504","Documented first edge of a circumscribed polygon","policy_hold","cards/C-003-cadquery-polygon.md","Verified on tag and head; similar maintainer preference; do not post automatically"
+"C-004","fonttools/fonttools","2026-12-29T20:29:51.110Z","5393","Ordinary SVG group matrix silently loses its inherited translation","ready_for_human","cards/C-004-fonttools-group-matrix.md","Owner review before any external submission"
