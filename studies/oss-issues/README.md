@@ -22,3 +22,7 @@
 ## Второй проход
 
 [8 проектов и 12 проверок](notes/batch-02.md), включая [первое ребро в CadQuery](cards/C-003-cadquery-polygon.md). Прочитать и воспроизвести можно без внешней публикации. Следующие серии вносятся по мере появления реальных случаев, не автоматической рассылкой.
+
+## Интенсивный третий проход
+
+Новый потолок 50 отчётов. [Журнал по всем конкретным проверкам, включая отсев](screening.csv), [отложенные по правилам находки](notes/batch-03-policy-holds.md). Новые карточки: [FontTools](cards/C-004-fonttools-group-matrix.md), [ExcelJS](cards/C-005-exceljs-csv-falsy.md), [Bezier.js](cards/C-006-bezierjs-project-distance.md), [Turf](cards/C-009-turf-z-translation-units.md), [Calamine](cards/C-010-calamine-ods-iso-time.md). Это отдельные воспроизведённые находки, а не подтверждения мейнтейнеров и не все опубликованные issues. Для публикаций смотрите только submitted.csv.
