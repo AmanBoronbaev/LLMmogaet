@@ -56,3 +56,10 @@ for expr in ["x == Blankson", "x == NonBlanks", "x == Ruiz"]:
 **Environment / verification:** Linux, CPython 3.12.16; reproduced on XlsxWriter 3.3.7 and main 98ef1f8. The saved rule was inspected as XML; on the release openpyxl 3.1.5 also read the nonblank rule. Microsoft Excel was not used.
 
 **AI assistance:** Astra 6.2 helped identify the behavior, run the reproducer, check earlier reports and draft this description. No claim of manual testing in Excel.
+
+
+## Verified outcome — maintainer fixed the bug
+
+[Owner acknowledged the report](https://github.com/jmcnamara/XlsxWriter/issues/1257#issuecomment-8198905851) at 20:28:49 UTC. [Actual fix on main](https://github.com/jmcnamara/XlsxWriter/commit/63ff35ec3e81d110317dab1f38e503f259155188) was committed 21:05:58 UTC: exact string membership instead of prefix regex; regression tests include Blankson equality and inequality. Issue closed at 21:06:35 and [owner publicly confirms the fix](https://github.com/jmcnamara/XlsxWriter/issues/1257#issuecomment-8199890237) at 21:06:51, authorAssociation OWNER.
+
+The patch adds #1257 to changelog under **3.3.8 – Unreleased**. Release not counted or claimed. Recorded as substantive human response, confirmed and fixed_default, not as a released fix. From actual issue creation 20:07:17 UTC to fix commit 21:05:58 is 58 minutes 41 seconds.

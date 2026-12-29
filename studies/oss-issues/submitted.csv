@@ -7,3 +7,4 @@ C-001,jmcnamara/XlsxWriter,https://github.com/jmcnamara/XlsxWriter/issues/1257,2
 "C-010","tafia/calamine","https://github.com/tafia/calamine/issues/908","2026-12-29T21:13:52Z","0.41.0","9022e357094bf006bb6f66ea040ba362c52c95ce","2500","2026-12-29T20:34:03.354Z","cards/C-010-calamine-ods-iso-time.md"
 "C-011","go-echarts/go-echarts","https://github.com/go-echarts/go-echarts/issues/649","2026-12-29T20:47:03Z","v2.7.3","46e3bd74d1e0adc0e8653770805856b03fb51f1a","7655","2026-12-29T20:39:48.008Z","cards/C-011-go-echarts-liquid-outline.md"
 "C-012","svg/svgo","https://github.com/svg/svgo/issues/2376","2026-12-29T21:19:06Z","4.1.0","8b555c50e2e53be34d99afa1db61c6be5d9d1311","22901","2026-12-29T21:17:43.067Z","cards/C-012-svgo-prefix-ids-references.md"
+"C-013","tidwall/gjson","https://github.com/tidwall/gjson/issues/425","2026-12-29T21:27:00Z","v1.22.2","7d337541863e8960fbe235a1aa8802083d5d91ab","15572","2026-12-29T21:22:26.359Z","cards/C-013-gjson-integral-decimal.md"
