@@ -1,0 +1,1 @@
+const {Bezier}=require('bezier-js');const b=new Bezier(0,0,5,4,10,0),p={x:10.1,y:-.08};const q=b.project(p);console.log(q.x,q.y,q.t,q.d,Math.hypot(q.x-p.x,q.y-p.y));const r=b.project({x:5,y:2});console.log(r.x,r.y,r.t,r.d);

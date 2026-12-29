@@ -1,0 +1,1 @@
+const ExcelJS=require('exceljs'); (async()=>{const w=new ExcelJS.Workbook();const s=w.addWorksheet('Results');const r=s.addRow([0,{formula:'1-1',result:0},false,{formula:'1=2',result:false},1,{formula:'1+0',result:1},true,{formula:'1=1',result:true}]);console.log(r.getCell(2).result,r.getCell(4).result,(await w.csv.writeBuffer()).toString());})();
