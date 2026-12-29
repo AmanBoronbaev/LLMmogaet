@@ -29,8 +29,14 @@
 
 [Go-ECharts: пропадающий контур диаграммы](cards/C-011-go-echarts-liquid-outline.md), [SVG-проверка](repros/go-echarts-outline/compare-html.stdout.txt).
 
-### Текущие опубликованные отчёты
+### Исторические итоги второй согласованной партии
 
 На момент регистрации второй согласованной партии — 7 реальных issues из цели до 50: ранее [XlsxWriter](https://github.com/jmcnamara/XlsxWriter/issues/1257), [FontTools](https://github.com/fonttools/fonttools/issues/4618), [ExcelJS](https://github.com/exceljs/exceljs/issues/3147), [Bezier.js](https://github.com/Pomax/bezierjs/issues/226); новые [Go-ECharts](https://github.com/go-echarts/go-echarts/issues/649), [Turf (уточнение документации)](https://github.com/Turfjs/turf/issues/3269), [Calamine](https://github.com/tafia/calamine/issues/908). Это фактические подачи, не подтверждения разработчиков. Все зафиксированы с UTC в [реестре](submitted.csv), окно 30 дней считается по каждой отдельной дате.
 
 **Поправка цели №2:** после 7 фактических подач цель уменьшена с 50 до 15. Данные до изменения сохранены; до 8 дополнительных при наличии достойных новых находок. [Протокол](PROTOCOL.md).
+
+## Текущий срез после пятого прохода
+
+**11 опубликованных issues из цели до 15.** 142 записи проверки в 99 проектах. [Регистрации](submitted.csv) и [события](events.csv) — источник истины. Из 11 отчётов один на текущий момент реально исправлен сопровождающим: [XlsxWriter #1257](https://github.com/jmcnamara/XlsxWriter/issues/1257), [коммит на main с двумя новыми regression tests](https://github.com/jmcnamara/XlsxWriter/commit/63ff35ec3e81d110317dab1f38e503f259155188). Это подтверждённый исправленный дефект, но выпуск релиза с исправлением еще не подтверждён. Десять остальных на момент среза были открыты и без комментариев. Другие новые отчёты: [SVGO](https://github.com/svg/svgo/issues/2376), [GJSON](https://github.com/tidwall/gjson/issues/425), [HTML-to-text](https://github.com/html-to-text/node-html-to-text/issues/334), [tabled](https://github.com/zhiburt/tabled/issues/617). См. также [доказательства удержанных находок](notes/round5-repro-holds.md) — не добавлять их к опубликованным.
+
+Окна наблюдения 30 дней ещё не завершены; данный срез не является статистическим выводом о доле подтверждений. Описательные метрики подводятся согласно [протоколу](PROTOCOL.md).
