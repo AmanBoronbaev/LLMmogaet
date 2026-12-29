@@ -15,4 +15,4 @@
 
 ## Первый проход
 
-[Карточка и английский черновик по XlsxWriter](cards/C-001-xlsxwriter-literal.md) · [Воспроизведение](repros/xlsxwriter_literal_filter.py) · [Почему more-itertools не отправляется](cards/C-002-more-itertools-timeout.md) · [Журнал отсечённых примеров](notes/screening-evidence.md). Реальные upstream-подачи и ответы проверяйте в отдельных CSV выше, а не по количеству кандидатов.
+[Карточка и английский черновик по XlsxWriter](cards/C-001-xlsxwriter-literal.md) · [Воспроизведение](repros/xlsxwriter_literal_filter.py) · [Почему more-itertools не отправляется](cards/C-002-more-itertools-timeout.md) · [Журнал отсечённых примеров](notes/screening-evidence.md). Первый размещённый отчёт: [XlsxWriter #1257](https://github.com/jmcnamara/XlsxWriter/issues/1257). Реальные upstream-подачи и ответы проверяйте в отдельных CSV выше, а не по количеству кандидатов.
