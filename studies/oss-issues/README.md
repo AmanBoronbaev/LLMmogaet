@@ -16,3 +16,7 @@
 ## Первый проход
 
 [Карточка и английский черновик по XlsxWriter](cards/C-001-xlsxwriter-literal.md) · [Воспроизведение](repros/xlsxwriter_literal_filter.py) · [Почему more-itertools не отправляется](cards/C-002-more-itertools-timeout.md) · [Журнал отсечённых примеров](notes/screening-evidence.md). Первый размещённый отчёт: [XlsxWriter #1257](https://github.com/jmcnamara/XlsxWriter/issues/1257). Реальные upstream-подачи и ответы проверяйте в отдельных CSV выше, а не по количеству кандидатов.
+
+## Второй проход
+
+[8 проектов и 12 проверок](notes/batch-02.md), включая [первое ребро в CadQuery](cards/C-003-cadquery-polygon.md). Прочитать и воспроизвести можно без внешней публикации. Следующие серии вносятся по мере появления реальных случаев, не автоматической рассылкой.

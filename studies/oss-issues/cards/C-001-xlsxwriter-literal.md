@@ -21,7 +21,7 @@
 
 ---
 
-## Draft for the project's bug form (not submitted)
+## Pre-publication draft (archived; the verified issue is linked above)
 
 **Title:** Bug: filter_column() saves the nonblank rule for the literal surname Blankson
 
