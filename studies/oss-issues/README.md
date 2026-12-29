@@ -26,3 +26,5 @@
 ## Интенсивный третий проход
 
 Новый потолок 50 отчётов. [Журнал по всем конкретным проверкам, включая отсев](screening.csv), [отложенные по правилам находки](notes/batch-03-policy-holds.md). Новые карточки: [FontTools](cards/C-004-fonttools-group-matrix.md), [ExcelJS](cards/C-005-exceljs-csv-falsy.md), [Bezier.js](cards/C-006-bezierjs-project-distance.md), [Turf](cards/C-009-turf-z-translation-units.md), [Calamine](cards/C-010-calamine-ods-iso-time.md). Это отдельные воспроизведённые находки, а не подтверждения мейнтейнеров и не все опубликованные issues. Для публикаций смотрите только submitted.csv.
+
+[Go-ECharts: пропадающий контур диаграммы](cards/C-011-go-echarts-liquid-outline.md), [SVG-проверка](repros/go-echarts-outline/compare-html.stdout.txt).
