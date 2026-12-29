@@ -4,7 +4,7 @@
 
 Both `PT9H30M` and `PT09H30M00S` are valid, equivalent ISO duration representations of 09:30 under [OASIS ODF schema](https://docs.oasis-open.org/office/OpenDocument/v1.3/OpenDocument-v1.3-part3-schema.html#attribute-office_time-value) and [XML Schema Duration](https://www.w3.org/TR/xmlschema-2/#duration-lexical-representation). Calamine's `as_duration` returns 34200 seconds for both; `as_time()` returns None for the first, Some(09:30) for the second. [HEAD implementation](https://github.com/tafia/calamine/blob/9022e357094bf006bb6f66ea040ba362c52c95ce/src/datatype.rs#L684-L697). Direct duplicate searches: as_time, as_duration, office:time-value, DurationIso, ODS/time, all issues and PRs. [#868](https://github.com/tafia/calamine/pull/868) corrected as_duration and kept as_time unchanged, [#903](https://github.com/tafia/calamine/pull/903) concerns invalid P/PT forms, [#300](https://github.com/tafia/calamine/pull/300) concerns fractional seconds; no exact duplication found. [Bug form](https://github.com/tafia/calamine/blob/9022e357094bf006bb6f66ea040ba362c52c95ce/.github/ISSUE_TEMPLATE/bug_report.yml) asks for real workbook file; our attached example was constructed for this reproduction. A [collaborator specifically asks not to submit repeated AI PRs but suggests bug reports instead](https://github.com/tafia/calamine/pull/718#issuecomment-6586962096). Submit at most one focused report, identify AI assistance, do not claim this file originates in a business or attach client data.
 
-## Draft (not submitted)
+## Original reviewed draft (before publication)
 
 **ODS: as_time() returns None for PT9H30M while accepting the equivalent PT09H30M00S**
 
@@ -36,4 +36,7 @@ Actual: A1 returns None for as_time(), B1 returns Some(09:30:00); both as_durati
 Disclosure: Identified, reproduced, searched against related reports and drafted with OpenAI Astra 6.2 AI assistance, using a synthetic workbook, not a claimed production incident.
 
 
-**Owner approval:** On 2026-12-29 UTC the owner approved this exact report for submission, including AI disclosure. No external issue is recorded until its real link and time are verified. Latest checks found no exact duplicates; publishing remains pending until authorized GitHub operation succeeds.
+**Owner approval:** On 2026-12-29 UTC the owner approved this exact report for submission, including AI disclosure. Final checks found no exact duplicates; publication is recorded below.
+
+
+**Verified upstream publication:** [tafia/calamine #908](https://github.com/tafia/calamine/issues/908), 2026-12-29T21:13:52Z. Author AmanBoronbaev; issue body discloses Astra 6.2 AI assistance. GitHub API confirmed state open, 0 comments at the registration check. No maintainer confirmation inferred. The synthetic 1,511-byte .ods is provided in the linked [GitHub attachment](https://github.com/user-attachments/files/36985733/calamine_times.ods.zip) as ZIP, as well as in the exact raw version in this study.

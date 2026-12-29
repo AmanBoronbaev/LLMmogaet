@@ -28,3 +28,7 @@
 Новый потолок 50 отчётов. [Журнал по всем конкретным проверкам, включая отсев](screening.csv), [отложенные по правилам находки](notes/batch-03-policy-holds.md). Новые карточки: [FontTools](cards/C-004-fonttools-group-matrix.md), [ExcelJS](cards/C-005-exceljs-csv-falsy.md), [Bezier.js](cards/C-006-bezierjs-project-distance.md), [Turf](cards/C-009-turf-z-translation-units.md), [Calamine](cards/C-010-calamine-ods-iso-time.md). Это отдельные воспроизведённые находки, а не подтверждения мейнтейнеров и не все опубликованные issues. Для публикаций смотрите только submitted.csv.
 
 [Go-ECharts: пропадающий контур диаграммы](cards/C-011-go-echarts-liquid-outline.md), [SVG-проверка](repros/go-echarts-outline/compare-html.stdout.txt).
+
+### Текущие опубликованные отчёты
+
+На момент регистрации второй согласованной партии — 7 реальных issues из цели до 50: ранее [XlsxWriter](https://github.com/jmcnamara/XlsxWriter/issues/1257), [FontTools](https://github.com/fonttools/fonttools/issues/4618), [ExcelJS](https://github.com/exceljs/exceljs/issues/3147), [Bezier.js](https://github.com/Pomax/bezierjs/issues/226); новые [Go-ECharts](https://github.com/go-echarts/go-echarts/issues/649), [Turf (уточнение документации)](https://github.com/Turfjs/turf/issues/3269), [Calamine](https://github.com/tafia/calamine/issues/908). Это фактические подачи, не подтверждения разработчиков. Все зафиксированы с UTC в [реестре](submitted.csv), окно 30 дней считается по каждой отдельной дате.
